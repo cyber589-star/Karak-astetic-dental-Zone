@@ -1,0 +1,634 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aesthetic Dental Zone - Karak</title>
+<meta name="description" content="Aesthetic Dental Zone, Karak - FCPS Endodontist, Dental Implants Expert, 10+ Years Experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#fff;--ink:#0b0b0c;--line:#e8e8e4;--wa:#25d366;--radius:26px;--pad:clamp(60px,10vw,105px)}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.container{width:min(1180px,92%);margin:auto}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.25,.46,.45,.94),transform .8s cubic-bezier(.25,.46,.45,.94)}.reveal.show{opacity:1;transform:none}.reveal-d1{transition-delay:.1s}.reveal-d2{transition-delay:.2s}.reveal-d3{transition-delay:.3s}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:50;padding:0 0;background:rgba(255,255,255,.92);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid rgba(0,0,0,.06);box-shadow:0 2px 20px rgba(0,0,0,.04)}
+.nav-inner{width:min(1100px,92%);margin:auto;display:flex;align-items:center;justify-content:space-between;height:110px}
+.brand{display:flex;align-items:center;gap:10px}.brand-logo{height:90px;width:auto;border-radius:6px}
+.brand-text{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:18px;color:var(--ink)}
+.nav-right{display:flex;align-items:center;gap:14px}
+.nav-call{display:inline-flex;align-items:center;gap:6px;padding:9px 18px;border-radius:8px;background:#111;color:#fff;font-size:13px;font-weight:700;transition:transform .3s,box-shadow .3s}
+.nav-call:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,.15)}
+.hamburger{display:flex;flex-direction:column;gap:5px;cursor:pointer;padding:8px;background:none;border:none}
+.hamburger span{display:block;width:22px;height:2px;background:#111;border-radius:2px;transition:transform .3s,opacity .3s}
+.hamburger.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.hamburger.active span:nth-child(2){opacity:0}
+.hamburger.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+.mobile-menu{position:fixed;top:110px;left:0;right:0;background:rgba(255,255,255,.98);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid rgba(0,0,0,.06);padding:0;max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s ease}
+.mobile-menu.open{max-height:400px;padding:16px 0}
+.mobile-menu a{display:block;padding:12px 24px;font-size:15px;font-weight:500;color:#333;transition:background .2s}
+.mobile-menu a:hover{background:#f5f5f5}
+.navlinks{display:none;gap:24px;font-size:13px;font-weight:500;color:#444}.navlinks a:hover{color:#000}
+@media(min-width:768px){.navlinks{display:flex}.brand-text{font-size:20px}.hamburger{display:none}.mobile-menu{display:none !important}}
+
+.hero{min-height:100svh;display:grid;place-items:center;padding:100px 0 60px;position:relative;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0.50) 0%,rgba(0,0,0,0.35) 50%,rgba(0,0,0,0.55) 100%);z-index:1}
+.hero-inner{position:relative;z-index:2;text-align:center;max-width:780px;margin:auto;padding:0 16px}
+.hero-kicker{display:inline-flex;gap:8px;align-items:center;font-size:12px;text-transform:uppercase;letter-spacing:.16em;color:rgba(255,255,255,.85);margin-bottom:20px}
+.hero-kicker .dot{width:7px;height:7px;background:#fff;border-radius:50%;animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(40px,10vw,90px);line-height:.95;letter-spacing:-.05em;color:#fff;text-shadow:0 2px 20px rgba(0,0,0,.3)}
+.hero p{max-width:520px;margin:20px auto 0;font-size:16px;color:rgba(255,255,255,.85);line-height:1.75;text-shadow:0 1px 8px rgba(0,0,0,.2)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;border-radius:999px;font-weight:700;font-size:14px;border:none;cursor:pointer;transition:transform .35s,box-shadow .35s;font-family:'DM Sans',sans-serif}.btn:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(0,0,0,.12)}
+.btn-wa{background:var(--wa);color:#fff}.btn-wa:hover{box-shadow:0 14px 32px rgba(37,211,102,.3)}
+.btn-outline{background:transparent;border:2px solid #111;color:#111}.btn-outline:hover{background:#111;color:#fff}
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fafaf8;padding:2px 0}
+.track{display:flex;width:max-content;animation:marq 28s linear infinite}
+.track span{padding:14px 32px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#555;white-space:nowrap}
+@keyframes marq{to{transform:translateX(-50%)}}
+.section{padding:var(--pad) 0}
+.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.18em;color:#888;margin-bottom:12px;font-weight:500}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(34px,6vw,64px);line-height:1;letter-spacing:-.04em}
+.section-lead{max-width:580px;color:#666;line-height:1.75;font-size:15px;margin-top:14px}
+.about{display:grid;gap:32px;align-items:center}
+.about-img{border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5;background:#eee}
+.about-img img{width:100%;height:100%;object-fit:cover}
+.about-text .section-title{margin-bottom:14px}
+.about-card{padding:28px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(150deg,#fff,#f7f7f3);margin-top:20px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px}
+.stat{padding:16px;border-radius:18px;background:#111;color:#fff;text-align:center}.stat strong{font-size:22px;display:block}.stat small{color:#bbb;font-size:12px}
+@media(min-width:768px){.about{grid-template-columns:1fr 1fr}}
+
+.services-section{padding:0;background:#fafaf7}
+.services-pin{position:sticky;top:0;height:100vh;overflow:hidden;z-index:1}
+.services-spacer{height:0}
+@media(max-width:767px){.services-spacer{height:500vh}}
+.services-header-pin{position:absolute;top:0;left:0;right:0;z-index:2;padding:20px 0 10px;background:rgba(250,250,247,0.95)}
+.services-header-inner{}
+.services-header-inner .eyebrow{margin-bottom:6px}
+.services-header-inner .section-title{font-size:clamp(24px,5vw,40px);line-height:1.1}
+.services-track{position:absolute;top:0;left:0;height:100%;display:flex;gap:0;padding:0;align-items:stretch;width:max-content;will-change:transform}
+.service-card{width:100vw;max-width:100vw;height:100vh;max-height:100vh;border-radius:0;overflow:hidden;background:#111;color:#fff;box-shadow:0 20px 50px rgba(0,0,0,.12);flex-shrink:0;display:flex;flex-direction:column}
+.service-card img{width:100%;flex:1;min-height:0;object-fit:cover;transition:transform .8s}.service-card:hover img{transform:scale(1.05)}
+.service-body{padding:20px 24px;flex-shrink:0}
+.service-body h3{font-family:'Playfair Display',serif;font-size:22px;margin-bottom:6px}
+.service-body p{color:#aaa;line-height:1.5;font-size:14px}
+@media(min-width:768px){.services-header-pin{display:none}.services-track{position:absolute;top:0;left:0;height:100%;display:flex;gap:24px;padding:40px 60px;align-items:center}.service-card{width:420px;max-width:420px;height:calc(100vh - 100px);max-height:580px;border-radius:20px}}
+.scroll-progress{width:min(1180px,92%);margin:0 auto;height:3px;background:#e0e0e0;border-radius:4px;overflow:hidden}
+.scroll-progress-bar{height:100%;background:#111;border-radius:4px;width:0%;transition:width .15s linear}
+.gallery-carousel{position:relative;overflow:hidden;border-radius:var(--radius);margin-top:20px;aspect-ratio:16/9;background:#eee}
+.gallery-slide{position:absolute;inset:0;opacity:0;transition:opacity 1s ease}.gallery-slide.active{opacity:1}
+.gallery-slide img{width:100%;height:100%;object-fit:cover}
+.gallery-nav{display:flex;justify-content:center;gap:8px;margin-top:20px}
+.gallery-dot{width:8px;height:8px;border-radius:50%;background:#ccc;cursor:pointer;transition:background .3s,transform .3s;border:none}.gallery-dot.active{background:#111;transform:scale(1.3)}
+.reviews-carousel{position:relative;max-width:680px;margin:30px auto 0;min-height:220px}
+.review-slide{opacity:0;transform:translateX(30px);transition:opacity .8s ease,transform .8s ease;pointer-events:none;position:absolute;inset:0}
+.review-slide.active{opacity:1;transform:translateX(0);pointer-events:auto;position:relative}
+.review-card{border:1px solid var(--line);border-radius:22px;padding:32px;background:#fff;text-align:center}
+.review-stars{letter-spacing:4px;font-size:18px;color:#f5a623;margin-bottom:16px}
+.review-card p{font-size:17px;line-height:1.75;color:#444;font-style:italic;max-width:500px;margin:0 auto}
+.review-card strong{display:block;margin-top:18px;font-size:14px;color:#111}
+.review-dots{display:flex;justify-content:center;gap:8px;margin-top:24px}
+.review-dot{width:8px;height:8px;border-radius:50%;background:#ccc;cursor:pointer;transition:background .3s,transform .3s;border:none}.review-dot.active{background:#111;transform:scale(1.3)}
+.video-cta{position:relative;min-height:60vh;display:grid;place-items:center;overflow:hidden}
+.video-cta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.video-cta::after{content:'';position:absolute;inset:0;background:rgba(0,0,0,.55);z-index:1}
+.video-cta-inner{position:relative;z-index:2;text-align:center;color:#fff;padding:0 16px}
+.video-cta-inner h2{font-family:'Playfair Display',serif;font-size:clamp(32px,7vw,60px);line-height:1;letter-spacing:-.04em;margin-bottom:20px}
+.contact-grid{display:grid;gap:14px;margin-top:28px}
+.contact-card{padding:22px;border:1px solid var(--line);border-radius:22px;background:#fafaf7}
+.contact-card small{display:block;color:#8a8a8a;text-transform:uppercase;letter-spacing:.12em;font-size:10px;margin-bottom:8px}
+.contact-card strong{font-size:16px}.contact-card a:hover{color:var(--wa)}
+.social-links{display:flex;gap:12px;margin-top:16px;flex-wrap:wrap}
+.social-link{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:13px;font-weight:600;transition:transform .3s,box-shadow .3s}
+.social-link:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.08)}
+.social-link svg{width:20px;height:20px}
+@media(min-width:768px){.contact-grid{grid-template-columns:repeat(3,1fr)}}
+.booking-section{background:#fff}
+.booking-form{max-width:700px;margin:0 auto}
+.booking-form form{display:grid;gap:14px}
+.form-row{display:grid;gap:14px}.form-row.two{grid-template-columns:1fr 1fr}
+.booking-form label{font-size:12px;color:#555;font-weight:600;display:block;margin-bottom:6px}
+.booking-form input,.booking-form select,.booking-form textarea{width:100%;border:1px solid #ddd;background:#fff;color:#111;border-radius:14px;padding:14px 16px;font:inherit;outline:none;transition:border-color .3s}
+.booking-form input:focus,.booking-form select:focus,.booking-form textarea:focus{border-color:#111}
+.booking-form textarea{min-height:110px;resize:vertical}
+.btn-submit{background:#111;color:#fff;padding:16px 28px;border-radius:999px;font-weight:700;font-size:15px;border:none;cursor:pointer;width:100%;font-family:'DM Sans',sans-serif;transition:transform .3s,box-shadow .3s}
+.btn-submit:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.15)}
+@media(min-width:768px){.form-row.two{grid-template-columns:1fr 1fr}}
+.location-section{background:#111;color:#fff;padding:var(--pad) 0}
+.location-section .eyebrow{color:#888}.location-section .section-title{color:#fff}
+.location-section .section-lead{color:#aaa}
+.map-wrap{border-radius:var(--radius);overflow:hidden;height:400px;background:#222;margin-top:30px}
+.map-wrap iframe{width:100%;height:100%;border:0}
+@media(max-width:767px){.map-wrap{height:280px}}
+footer{padding:40px 0 50px;border-top:1px solid var(--line);color:#777;font-size:13px}
+.footer-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.footer-col h4{font-size:14px;font-weight:700;color:#111;margin-bottom:12px}
+.footer-col a{display:block;color:#777;margin-bottom:8px;transition:color .3s;font-size:13px}.footer-col a:hover{color:#111}
+.footer-col p{line-height:1.7;font-size:13px}
+.footer-bottom{margin-top:30px;padding-top:20px;border-top:1px solid var(--line);text-align:center;font-size:12px;color:#999;grid-column:1/-1}
+@media(min-width:768px){.footer-grid{grid-template-columns:1.5fr 1fr 1fr 1.5fr}}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;color:#fff;box-shadow:0 12px 35px rgba(37,211,102,.36);animation:waPulse 2.2s infinite;transition:transform .3s}
+.wa-float:hover{transform:scale(1.1)}.wa-float svg{width:27px;height:27px;fill:currentColor}
+@keyframes waPulse{0%,100%{box-shadow:0 12px 35px rgba(37,211,102,.35)}50%{box-shadow:0 12px 45px rgba(37,211,102,.62)}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <img src="assets/Logo.png" alt="Aesthetic Dental Zone Logo" class="brand-logo">
+      <span class="brand-text">Aesthetic Dental Zone</span>
+    </a>
+    <div class="navlinks">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#booking">Book</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-right">
+      <a class="nav-call" href="tel:+923325505655">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.07 21 3 13.93 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg>
+        Call Now
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#booking">Book Appointment</a>
+  <a href="#contact">Contact</a>
+  <a href="tel:+923325505655" style="color:var(--wa);font-weight:700">Call 0332 5505655</a>
+</div>
+
+<header class="hero" id="top">
+  <video autoplay muted loop playsinline preload="auto">
+    <source src="assets/AQNNmc2nWhaucWZYPWhkxwcvood9Yv-PodKMcJWRDKuvv4k-v1F9EiklG7ir3JNfdY33t7CHM4t6RnGfDpl_yTo.mp4" type="video/mp4">
+  </video>
+  <div class="hero-inner">
+    <div class="hero-kicker reveal"><span class="dot"></span> Karak Civic Centre &bull; Jail Chowk</div>
+    <h1 class="reveal reveal-d1">A better smile,<br>built around you.</h1>
+    <p class="reveal reveal-d2">FCPS Endodontist &middot; Dental Implants Expert &middot; 10+ Years Experience. Advanced, pain-free dental treatments with modern techniques.</p>
+    <div class="hero-actions reveal reveal-d3">
+      <a class="btn btn-wa" href="https://wa.me/923325505655" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.08 0C5.55 0 .24 5.31.24 11.84c0 2.09.55 4.13 1.6 5.92L.15 24l6.42-1.68a11.83 11.83 0 0 0 5.5 1.4h.01c6.53 0 11.84-5.31 11.84-11.84 0-3.17-1.23-6.15-3.4-8.4ZM12.08 21.7h-.01a9.83 9.83 0 0 1-5.01-1.37l-.36-.21-3.81 1 1.02-3.71-.24-.38a9.82 9.82 0 1 1 8.41 4.67Zm5.39-7.38c-.29-.15-1.72-.85-1.99-.95-.27-.1-.46-.15-.66.15-.19.29-.75.95-.92 1.15-.17.19-.34.22-.63.07-.29-.15-1.23-.45-2.34-1.43-.86-.77-1.44-1.72-1.61-2.01-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.19-.29.29-.49.1-.19.05-.37-.02-.51-.07-.15-.66-1.59-.9-2.18-.24-.58-.49-.5-.66-.51h-.56c-.19 0-.51.07-.78.37-.27.29-1.02 1-1.02 2.44s1.05 2.83 1.2 3.02c.15.19 2.06 3.14 5 4.4.7.3 1.25.48 1.68.61.71.23 1.36.2 1.87.12.57-.09 1.72-.7 1.96-1.37.24-.68.24-1.26.17-1.38-.07-.12-.26-.2-.55-.35Z"/></svg>
+        Book on WhatsApp
+      </a>
+      <a class="btn btn-outline" href="#services">Our Services</a>
+    </div>
+  </div>
+</header>
+
+<div class="marquee"><div class="track"><span>ROOT CANAL</span><span>DENTAL IMPLANTS</span><span>TEETH WHITENING</span><span>CROWNS &amp; BRIDGES</span><span>INVISIBLE ALIGNERS</span><span>PRP / PRGF</span><span>ROOT CANAL</span><span>DENTAL IMPLANTS</span><span>TEETH WHITENING</span><span>CROWNS &amp; BRIDGES</span><span>INVISIBLE ALIGNERS</span><span>PRP / PRGF</span></div></div>
+
+<section class="section" id="about">
+  <div class="container">
+    <div class="about">
+      <div class="about-img reveal">
+        <img src="assets/unnamed (5).jpg" alt="Dr. Naveed Aslam - Specialist Endodontist">
+      </div>
+      <div class="about-text">
+        <div class="eyebrow reveal">About the Doctor</div>
+        <h2 class="section-title reveal reveal-d1">Dr. Naveed Aslam</h2>
+        <p class="section-lead reveal reveal-d2">Specialist Endodontist (FCPS) with over 10 years of clinical experience in advanced root canal therapy, dental implantology, and aesthetic restorations. Trained in modern pain-free techniques with a patient-first approach.</p>
+        <div class="about-card reveal reveal-d3">
+          <div class="eyebrow">Why patients choose us</div>
+          <p style="font-size:15px;line-height:1.75;color:#555">A calm approach to diagnosis, clear treatment options, and a modern clinical experience designed around patient comfort. Certified in implant dentistry with a focus on gentle, precise care.</p>
+          <div class="stats">
+            <div class="stat"><strong>10+</strong><small>Years experience</small></div>
+            <div class="stat"><strong>FCPS</strong><small>Endodontist</small></div>
+            <div class="stat"><strong>Implants</strong><small>Certified expert</small></div>
+            <div class="stat"><strong>Pain-free</strong><small>Modern techniques</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services-section" id="services">
+  <div class="services-pin" id="servicesPin">
+    <div class="services-header-pin">
+      <div class="container services-header-inner">
+        <div class="eyebrow reveal">What We Offer</div>
+        <h2 class="section-title reveal reveal-d1">Dental care, without the visual clutter.</h2>
+      </div>
+    </div>
+    <div class="services-track" id="servicesTrack">
+      <article class="service-card"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=800&h=500&fit=crop" alt="Root Canal Treatment"><div class="service-body"><h3>Root Canal Treatment</h3><p>Focused endodontic care with modern techniques for comfortable, pain-free treatment. Precision diagnosis and lasting results.</p></div></article>
+      <article class="service-card"><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&h=500&fit=crop" alt="Dental Implants"><div class="service-body"><h3>Dental Implants</h3><p>Implant dentistry with specialist planning. Restore missing teeth with natural-looking, durable implant solutions.</p></div></article>
+      <article class="service-card"><img src="assets/images.jpg" alt="Teeth Whitening"><div class="service-body"><h3>Teeth Whitening</h3><p>Aesthetic smile enhancement designed for a cleaner, brighter appearance. Professional-grade whitening treatments.</p></div></article>
+      <article class="service-card"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800&h=500&fit=crop" alt="Crowns and Bridges"><div class="service-body"><h3>Crowns &amp; Bridges</h3><p>Restorative solutions designed to bring back function and confidence. Custom-fitted for a natural look.</p></div></article>
+      <article class="service-card"><img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=800&h=500&fit=crop" alt="Invisible Aligners"><div class="service-body"><h3>Invisible Aligners</h3><p>Discreet orthodontic treatment for patients seeking a subtle smile journey. Clear aligners, real results.</p></div></article>
+      <article class="service-card"><img src="assets/istockphoto-1282976214-612x612.jpg" alt="PRP / PRGF Treatment"><div class="service-body"><h3>PRP / PRGF</h3><p>Modern regenerative options for faster healing and enhanced treatment outcomes. Advanced biological dentistry.</p></div></article>
+    </div>
+  </div>
+  <div class="services-spacer" id="servicesSpacer"></div>
+  <div class="scroll-progress"><div class="scroll-progress-bar" id="progressBar"></div></div>
+</section>
+
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="eyebrow reveal">Visual Tour</div>
+    <h2 class="section-title reveal reveal-d1">A cleaner, calmer way to experience dentistry.</h2>
+    <div class="gallery-carousel reveal reveal-d2" id="galleryCarousel">
+      <div class="gallery-slide active"><img src="assets/unnamed (1).jpg" alt="Clinic Gallery Image 1"></div>
+      <div class="gallery-slide"><img src="assets/unnamed (2).jpg" alt="Clinic Gallery Image 2"></div>
+      <div class="gallery-slide"><img src="assets/unnamed (3).jpg" alt="Clinic Gallery Image 3"></div>
+      <div class="gallery-slide"><img src="assets/unnamed (4).jpg" alt="Clinic Gallery Image 4"></div>
+    </div>
+    <div class="gallery-nav" id="galleryNav">
+      <button class="gallery-dot active" data-i="0"></button>
+      <button class="gallery-dot" data-i="1"></button>
+      <button class="gallery-dot" data-i="2"></button>
+      <button class="gallery-dot" data-i="3"></button>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="eyebrow reveal">Patient Reviews</div>
+    <h2 class="section-title reveal reveal-d1">Trusted by patients who value good care.</h2>
+    <div class="reviews-carousel reveal reveal-d2" id="reviewsCarousel">
+      <div class="review-slide active">
+        <div class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>High-standard clinic with excellent sterilization. Dr. Naveed Aslam is very professional and caring. Highly recommended for root canal and implant treatments.</p>
+          <strong>- Amit Verma</strong>
+        </div>
+      </div>
+      <div class="review-slide">
+        <div class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>Very hygienic environment and competent consultant. The entire experience was smooth and painless. Best dental clinic in Karak.</p>
+          <strong>- Sunny Agarwal</strong>
+        </div>
+      </div>
+      <div class="review-slide">
+        <div class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>Modern clinic, friendly staff, great experience. The doctor explained everything clearly and the treatment was completely pain-free.</p>
+          <strong>- Shahzeb Khanzada</strong>
+        </div>
+      </div>
+      <div class="review-slide">
+        <div class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>Professional treatment with excellent care. I got my dental implants done here and the results are outstanding. Worth every penny.</p>
+          <strong>- Sajid Ali</strong>
+        </div>
+      </div>
+      <div class="review-slide">
+        <div class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>Amazing clinic with state-of-the-art equipment. Dr. Naveed is truly an expert endodontist. My whole family visits this clinic now.</p>
+          <strong>- Musharaf Usman</strong>
+        </div>
+      </div>
+      <div class="review-slide">
+        <div class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>Excellent care and professionalism. The clinic atmosphere is calm and the treatment quality is top-notch. Highly recommended!</p>
+          <strong>- Muhammad Noman</strong>
+        </div>
+      </div>
+    </div>
+    <div class="review-dots" id="reviewDots"></div>
+  </div>
+</section>
+
+<section class="video-cta" id="videocta">
+  <img src="assets/hero.webp" alt="Transform your smile">
+  <div class="video-cta-inner">
+    <h2 class="reveal">Transform Your<br>Smile Today</h2>
+    <a class="btn btn-wa reveal reveal-d1" href="https://wa.me/923325505655" target="_blank" style="margin-top:8px">Book Now</a>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container">
+    <div class="eyebrow reveal">Contact Us</div>
+    <h2 class="section-title reveal reveal-d1">Get in touch with us.</h2>
+    <div class="contact-grid">
+      <div class="contact-card reveal">
+        <small>Phone</small>
+        <a href="tel:+923325505655"><strong>0332 5505655</strong></a>
+      </div>
+      <div class="contact-card reveal reveal-d1">
+        <small>Location</small>
+        <strong>Karak Civic Centre, Jail Chowk, Karak</strong>
+      </div>
+    </div>
+    <div class="reveal reveal-d3" style="margin-top:20px">
+      <div class="eyebrow" style="margin-bottom:12px">Follow Us</div>
+      <div class="social-links">
+        <a class="social-link" href="https://www.facebook.com/aestheticdentalzonekarak/reels/?locale=zh_CN" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="#1877F2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          Facebook
+        </a>
+        <a class="social-link" href="https://www.instagram.com/aesth_eticdental/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="url(#ig)"><defs><linearGradient id="ig" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#feda75"/><stop offset="25%" stop-color="#fa7e1e"/><stop offset="50%" stop-color="#d62976"/><stop offset="75%" stop-color="#962fbf"/><stop offset="100%" stop-color="#4f5bd5"/></linearGradient></defs><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 1 0 0-12.324zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405a1.441 1.441 0 1 1-2.882 0 1.441 1.441 0 0 1 2.882 0z"/></svg>
+          Instagram
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section booking-section" id="booking">
+  <div class="container">
+    <div class="booking-form">
+      <div class="eyebrow reveal">Book an Appointment</div>
+      <h2 class="section-title reveal reveal-d1">Let's plan your next visit.</h2>
+      <p class="section-lead reveal reveal-d2" style="margin-bottom:24px">Fill in your details and send an appointment request via WhatsApp.</p>
+      <form id="waForm" class="reveal reveal-d3">
+        <div class="form-row two">
+          <div><label for="name">Your Name</label><input id="name" required placeholder="Enter your full name"></div>
+          <div><label for="phone">Phone Number</label><input id="phone" required placeholder="03xx xxxxxxx"></div>
+        </div>
+        <div class="form-row two">
+          <div><label for="service">Service</label><select id="service"><option>Root Canal Treatment</option><option>Dental Implants</option><option>Teeth Whitening</option><option>Crowns &amp; Bridges</option><option>Invisible Aligners</option><option>PRP / PRGF</option></select></div>
+          <div><label for="time">Preferred Time</label><input id="time" placeholder="e.g. Tomorrow afternoon"></div>
+        </div>
+        <div><label for="msg">Message</label><textarea id="msg" placeholder="Tell us briefly how we can help..."></textarea></div>
+        <button class="btn-submit" type="submit">Send Appointment Request</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="location-section" id="location">
+  <div class="container">
+    <div class="eyebrow reveal">Find Us</div>
+    <h2 class="section-title reveal reveal-d1">Visit our clinic.</h2>
+    <p class="section-lead reveal reveal-d2">Conveniently located at Karak Civic Centre, Jail Chowk. Easy to find with parking available nearby.</p>
+    <div class="map-wrap reveal reveal-d3">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13605.37!2d71.1418501!3d33.1284197!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38d87950ebf9385b%3A0x253af412402f2c7a!2sAesthetic%20Dental%20Zone!5e0!3m2!1sen!2s!4v1!5m2!1sen!2s" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Aesthetic Dental Zone Location"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Aesthetic Dental Zone</h4>
+        <p>Advanced, pain-free dental treatments with modern techniques. Led by Dr. Naveed Aslam, FCPS Endodontist with 10+ years of experience.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#booking">Book Appointment</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="#services">Root Canal Treatment</a>
+        <a href="#services">Dental Implants</a>
+        <a href="#services">Teeth Whitening</a>
+        <a href="#services">Crowns &amp; Bridges</a>
+        <a href="#services">Invisible Aligners</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <a href="tel:+923325505655">0332 5505655</a>
+        <a href="mailto:info@aestheticdentalzone.com">info@aestheticdentalzone.com</a>
+        <a href="https://www.google.com/maps/place/Aesthetic+Dental+Zone/@33.1284197,71.1058013,5123m/data=!3m1!1e3!4m10!1m2!2m1!1sdental+clinic++in++karak!3m6!1s0x38d87950ebf9385b:0x253af412402f2c7a!8m2!3d33.1284197!4d71.1418501!15sChhkZW50YWwgY2xpbmljICBpbiAga2FyYWtaGCIWZGVudGFsIGNsaW5pYyBpbiBrYXJha5IBC2VuZG9kb250aXN0mgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDIxU2VGWXdUbkpOVjJjMVdqTkNNbU15ZUhwUmEyc3hUVEkxUmsxRlJSQULgAQD6AQQIMxA3!16s%2Fg%2F11qgr6fp9t?hl=en-US&entry=ttu&g_ep=EgoyMDI2MDgxOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Karak Civic Centre, Jail Chowk</a>
+        <div class="social-links" style="margin-top:12px">
+          <a class="social-link" href="https://www.facebook.com/aestheticdentalzonekarak/reels/?locale=zh_CN" target="_blank" rel="noopener" style="padding:8px 14px;font-size:12px">
+            <svg viewBox="0 0 24 24" fill="#1877F2" width="16" height="16"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            Facebook
+          </a>
+          <a class="social-link" href="https://www.instagram.com/aesth_eticdental/" target="_blank" rel="noopener" style="padding:8px 14px;font-size:12px">
+            <svg viewBox="0 0 24 24" fill="#E4405F" width="16" height="16"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 1 0 0-12.324zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405a1.441 1.441 0 1 1-2.882 0 1.441 1.441 0 0 1 2.882 0z"/></svg>
+            Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Aesthetic Dental Zone. All rights reserved.</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/923325505655" target="_blank" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.08 0C5.55 0 .24 5.31.24 11.84c0 2.09.55 4.13 1.6 5.92L.15 24l6.42-1.68a11.83 11.83 0 0 0 5.5 1.4h.01c6.53 0 11.84-5.31 11.84-11.84 0-3.17-1.23-6.15-3.4-8.4ZM12.08 21.7h-.01a9.83 9.83 0 0 1-5.01-1.37l-.36-.21-3.81 1 1.02-3.71-.24-.38a9.82 9.82 0 1 1 8.41 4.67Zm5.39-7.38c-.29-.15-1.72-.85-1.99-.95-.27-.1-.46-.15-.66.15-.19.29-.75.95-.92 1.15-.17.19-.34.22-.63.07-.29-.15-1.23-.45-2.34-1.43-.86-.77-1.44-1.72-1.61-2.01-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.19-.29.29-.49.1-.19.05-.37-.02-.51-.07-.15-.66-1.59-.9-2.18-.24-.58-.49-.5-.66-.51h-.56c-.19 0-.51.07-.78.37-.27.29-1.02 1-1.02 2.44s1.05 2.83 1.2 3.02c.15.19 2.06 3.14 5 4.4.7.3 1.25.48 1.68.61.71.23 1.36.2 1.87.12.57-.09 1.72-.7 1.96-1.37.24-.68.24-1.26.17-1.38-.07-.12-.26-.2-.55-.35Z"/></svg>
+</a>
+
+<script>
+(function(){
+  // ── HAMBURGER MENU ──
+  var hamburger = document.getElementById('hamburger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  if(hamburger && mobileMenu){
+    hamburger.addEventListener('click', function(){
+      this.classList.toggle('active');
+      mobileMenu.classList.toggle('open');
+    });
+    mobileMenu.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        hamburger.classList.remove('active');
+        mobileMenu.classList.remove('open');
+      });
+    });
+  }
+
+  // ── REVEAL ON SCROLL ──
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting) e.target.classList.add('show'); });
+  }, {threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  // ── SERVICES SCROLL-JACKING (STICKY + SCROLL-BASED) ──
+  var pin = document.getElementById('servicesPin');
+  var track = document.getElementById('servicesTrack');
+  var spacer = document.getElementById('servicesSpacer');
+  var bar = document.getElementById('progressBar');
+  var progress = 0;
+  var cardCount = 6;
+
+  function getMaxTx(){
+    if(!pin || !track) return 0;
+    var cards = track.querySelectorAll('.service-card');
+    if(!cards.length) return 0;
+    var cardW = cards[0].getBoundingClientRect().width;
+    return Math.max(0, (cardW * cards.length) - pin.clientWidth);
+  }
+
+  function updateTrack(){
+    if(!pin || !track) return;
+    var maxTx = getMaxTx();
+    track.style.transform = 'translate3d(' + (-(maxTx * progress)) + 'px,0,0)';
+    if(bar) bar.style.width = (progress * 100) + '%';
+  }
+
+  function setSpacer(){
+    if(!spacer || !pin) return;
+    var isMobile = window.innerWidth < 768;
+    if(isMobile){
+      spacer.style.height = ((cardCount - 1) * 100) + 'vh';
+    } else {
+      spacer.style.height = '0px';
+    }
+  }
+
+  setSpacer();
+  window.addEventListener('resize', function(){ setSpacer(); updateTrack(); });
+
+  window.addEventListener('scroll', function(){
+    if(!pin || !track) return;
+    var isMobile = window.innerWidth < 768;
+
+    if(isMobile && spacer.offsetHeight > 0){
+      var section = pin.parentElement;
+      var sectionTop = section.offsetTop;
+      var scrollY = window.pageYOffset || document.documentElement.scrollTop;
+      var scrollDist = spacer.offsetHeight;
+      if(scrollY >= sectionTop && scrollY <= sectionTop + scrollDist){
+        progress = (scrollY - sectionTop) / scrollDist;
+      } else if(scrollY < sectionTop){
+        progress = 0;
+      } else {
+        progress = 1;
+      }
+      updateTrack();
+    }
+  }, {passive: true});
+
+  // Desktop: wheel-based scroll jacking
+  window.addEventListener('wheel', function(e){
+    if(!pin || !track) return;
+    if(window.innerWidth < 768) return;
+
+    var r = pin.getBoundingClientRect();
+    var entering = r.top > 0 && r.top < window.innerHeight;
+    var leaving = r.bottom < window.innerHeight && r.bottom > 0;
+    var inRange = r.top <= 0 && r.bottom >= window.innerHeight;
+
+    if(e.deltaY > 0){
+      if(entering && progress <= 0) return;
+      if(inRange){
+        e.preventDefault();
+        if(progress < 1){
+          progress = Math.min(1, progress + (1/cardCount));
+          updateTrack();
+        }
+        return;
+      }
+      if(progress >= 1 && leaving) return;
+    } else if(e.deltaY < 0){
+      if(entering && progress <= 0) return;
+      if(inRange){
+        e.preventDefault();
+        if(progress > 0){
+          progress = Math.max(0, progress - (1/cardCount));
+          updateTrack();
+        }
+        return;
+      }
+    }
+  }, {passive: false});
+
+  // ── GALLERY AUTO CAROUSEL ──
+  var gallerySlides = document.querySelectorAll('#galleryCarousel .gallery-slide');
+  var galleryDots = document.querySelectorAll('#galleryNav .gallery-dot');
+  var galleryIdx = 0;
+  var galleryTimer;
+
+  function showGallery(i){
+    gallerySlides.forEach(function(s){ s.classList.remove('active'); });
+    galleryDots.forEach(function(d){ d.classList.remove('active'); });
+    galleryIdx = i;
+    gallerySlides[i].classList.add('active');
+    galleryDots[i].classList.add('active');
+  }
+
+  function nextGallery(){
+    showGallery((galleryIdx + 1) % gallerySlides.length);
+  }
+
+  galleryDots.forEach(function(dot){
+    dot.addEventListener('click', function(){
+      clearInterval(galleryTimer);
+      showGallery(parseInt(this.dataset.i));
+      galleryTimer = setInterval(nextGallery, 5000);
+    });
+  });
+  galleryTimer = setInterval(nextGallery, 5000);
+
+  // ── REVIEWS AUTO CAROUSEL ──
+  var reviewSlides = document.querySelectorAll('#reviewsCarousel .review-slide');
+  var reviewDotsContainer = document.getElementById('reviewDots');
+  var reviewIdx = 0;
+  var reviewTimer;
+
+  reviewSlides.forEach(function(_, i){
+    var dot = document.createElement('button');
+    dot.className = 'review-dot' + (i === 0 ? ' active' : '');
+    dot.dataset.i = i;
+    dot.addEventListener('click', function(){
+      clearInterval(reviewTimer);
+      showReview(parseInt(this.dataset.i));
+      reviewTimer = setInterval(nextReview, 5000);
+    });
+    reviewDotsContainer.appendChild(dot);
+  });
+  var reviewDotEls = reviewDotsContainer.querySelectorAll('.review-dot');
+
+  function showReview(i){
+    reviewSlides.forEach(function(s){ s.classList.remove('active'); });
+    reviewDotEls.forEach(function(d){ d.classList.remove('active'); });
+    reviewIdx = i;
+    reviewSlides[i].classList.add('active');
+    reviewDotEls[i].classList.add('active');
+  }
+
+  function nextReview(){
+    showReview((reviewIdx + 1) % reviewSlides.length);
+  }
+  reviewTimer = setInterval(nextReview, 5000);
+
+  // ── BOOKING FORM TO WHATSAPP ──
+  document.getElementById('waForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    var service = document.getElementById('service').value;
+    var time = document.getElementById('time').value.trim();
+    var msg = document.getElementById('msg').value.trim();
+    var text = 'Hello Aesthetic Dental Zone, I would like to book an appointment.\n\nName: ' + name + '\nPhone: ' + phone + '\nService: ' + service + '\nPreferred time: ' + time + '\nMessage: ' + msg;
+    window.open('https://wa.me/923325505655?text=' + encodeURIComponent(text), '_blank');
+  });
+
+  // ── SMOOTH SCROLL ──
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var target = document.querySelector(this.getAttribute('href'));
+      if(target){
+        e.preventDefault();
+        target.scrollIntoView({behavior:'smooth', block:'start'});
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
